@@ -1,6 +1,6 @@
 # Characters
 
-## Main Character
+## AutomaBro
 ## The Scientist
 ## BroBot
 
