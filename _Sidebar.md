@@ -1,1 +1,1 @@
-# [ESC](https://github.com/StopperThomas/CCL4/wiki/CCL4-ESC)
+# [ESC](https://github.com/StopperThomas/CCL4/wiki/ESC)
