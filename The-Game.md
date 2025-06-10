@@ -8,7 +8,7 @@ Why? Because the only other option is imminent doom.
 Once the timer hits 0, you're done for.
 
 In order to reach the door, you must solve several [puzzle challenges](https://github.com/StopperThomas/CCL4/wiki/The-Game#puzzles).
-Your only outside contact is the ominous [Scientist](https://github.com/StopperThomas/CCL4/wiki/The-Game#the-scientist), who doesn’t seem to be on your side-at least not until you’re on the other side. Haha!
+Your only outside contact is the ominous [Scientist](https://github.com/StopperThomas/CCL4/wiki/The-Game#the-scientist), who doesn’t seem to be on your side - at least not until you’re on the other side. Haha!
 
 Only [BroBots](https://github.com/StopperThomas/CCL4/wiki/The-Game#brobots) seem to be your friends and helpers, so don’t cross thenm or think for one second that you're too smart to interact with them!
 
@@ -20,7 +20,7 @@ Only [BroBots](https://github.com/StopperThomas/CCL4/wiki/The-Game#brobots) seem
 # Characters
 
 ## AutomaBro
-AutomaBro is the latest version in a range of fully automated helper robots, designed to work independently on any given problem and assist with everyday tasks. In order to enter full production like its predecessors, it must pass the Scientist's tests—specifically designed to prove that it is sentient and intelligent enough to exist on its own outside the test environment.
+AutomaBro is the latest version in a range of fully automated helper robots, designed to work independently on any given problem and assist with everyday tasks. In order to enter full production like its predecessors, it must pass the Scientist's tests - specifically designed to prove that it is sentient and intelligent enough to exist on its own outside the test environment.
 
 ## The Scientist
 The Scientist is the mysterious and cold overseer of the testing facility. He is responsible for designing and supervising the intelligence tests for AutomaBro and other models. Though he appears neutral and professional, his methods are often questionable, and his true intentions remain unclear. He rarely offers help, and his interactions suggest he enjoys watching the subjects struggle more than succeed.
