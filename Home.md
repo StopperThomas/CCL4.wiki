@@ -4,4 +4,5 @@ Here you will find extensive documentation of our process and all the infos abou
 ## Whats is Esc?
 More details can be found here: [The Game](https://github.com/StopperThomas/CCL4/wiki/The-Game)
 ## Who are we?
+Group 14
 
