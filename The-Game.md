@@ -26,7 +26,7 @@ AutomaBro is the latest version in a range of fully automated helper robots, des
 The Scientist is the mysterious and cold overseer of the testing facility. He is responsible for designing and supervising the intelligence tests for AutomaBro and other models. Though he appears neutral and professional, his methods are often questionable, and his true intentions remain unclear. He rarely offers help, and his interactions suggest he enjoys watching the subjects struggle more than succeed.
 
 ## BroBots
-BroBots are outdated models that only show signs of moderate intelligence—just enough to help or fulfill simple orders. Since they were among the first working models to enter full production, the Scientist keeps a few of them around to interact with test subjects during the test timeframe. Though officially advertised as simple-minded, these little fellas sometimes like to wreak havoc, which means they don’t always receive favorable treatment from the Scientist.
+BroBots are outdated models that only show signs of moderate intelligence - just enough to help or fulfill simple orders. Since they were among the first working models to enter full production, the Scientist keeps a few of them around to interact with test subjects during the test timeframe. Though officially advertised as simple-minded, these little fellas sometimes like to wreak havoc, which means they don’t always receive favorable treatment from the Scientist.
 
 # Puzzles
 
