@@ -1,1 +1,8 @@
-Our greta Mechanics
+# Player Movement
+
+# Player Interactions
+
+# Environmental Interactions
+
+# Puzzle Mechanics
+
