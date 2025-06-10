@@ -12,6 +12,8 @@ Your only outside contact is the ominous [Scientist](https://github.com/StopperT
 
 Only [BroBots](https://github.com/StopperThomas/CCL4/wiki/The-Game#brobots) seem to be your friends and helpers, so don’t cross thenm or think for one second that you're too smart to interact with them!
 
+## Full Walkthrough
+
 
 
 
