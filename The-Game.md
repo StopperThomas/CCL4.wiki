@@ -3,7 +3,7 @@
 # Story
 
 ## Once you press Start its time to ESC!
-You are AutomaBro, and your goal is to get through the END DOOR!
+You are [AutomaBro](https://github.com/StopperThomas/CCL4/wiki/The-Game#automabro), and your goal is to get through the END DOOR!
 Why? Because the only other option is imminent doom.
 Once the timer hits 0, you're done for.
 
