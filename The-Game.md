@@ -2,7 +2,7 @@
 
 # Story
 
-Once you press Start its time to ESCm !
+## Once you press Start its time to ESC!
 You are AutomaBro and your goal is to get through the END DOOR! Why? Because the only other option is immenent doom. Once the timer hits 0 you are done for. In order to get to the door you have to solve svereal puzzle challenges, the only outside contact is the ominous scientist who does not seem to be on youtr side, at least until you are on the other side - haha ! Only BroBot seems to be your frined and helper, so don´t cross him or think for one secodn you are to smart to interact with him !
 
 
