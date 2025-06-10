@@ -20,13 +20,13 @@ Only [BroBots](https://github.com/StopperThomas/CCL4/wiki/The-Game#brobots) seem
 # Characters
 
 ## AutomaBro
-Automabro is the latest version of a range of fully automated helper robots that should work independently on any given problem and help with everyday tasks. In order to go into full production like its predecessors it needs to fullfill the scientist tests, specially designed to proof that it is sentient and intelligent enough to exist on its own outside of the test environment.
+AutomaBro is the latest version in a range of fully automated helper robots, designed to work independently on any given problem and assist with everyday tasks. In order to enter full production like its predecessors, it must pass the Scientist's tests—specifically designed to prove that it is sentient and intelligent enough to exist on its own outside the test environment.
 
 ## The Scientist
+The Scientist is the mysterious and cold overseer of the testing facility. He is responsible for designing and supervising the intelligence tests for AutomaBro and other models. Though he appears neutral and professional, his methods are often questionable, and his true intentions remain unclear. He rarely offers help, and his interactions suggest he enjoys watching the subjects struggle more than succeed.
 
 ## BroBots
-BroBots are outdated models and only shows signs of moderate intelligent, just enough to help or fullfill simple orders. Since it was one of the first working models that got into full production, the scientist likes to keep a few of them arround to interact with the test subjects during the tests timeframe. Even though only advertised as simpel minded these little fellas also like to wreak havoc sometimes and therefore get not always favourable treatment form the scinetist.
-
+BroBots are outdated models that only show signs of moderate intelligence—just enough to help or fulfill simple orders. Since they were among the first working models to enter full production, the Scientist keeps a few of them around to interact with test subjects during the test timeframe. Though officially advertised as simple-minded, these little fellas sometimes like to wreak havoc, which means they don’t always receive favorable treatment from the Scientist.
 
 # Puzzles
 
