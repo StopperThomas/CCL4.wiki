@@ -1,3 +1,5 @@
+# Logo
+
 # Story
 
 # Characters
