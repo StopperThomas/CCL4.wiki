@@ -8,6 +8,13 @@
 # References
 
 ## Characters
+![Character6](https://github.com/user-attachments/assets/aa70a06f-654e-4f5c-952d-c0cf38e24d76)
+![Character5](https://github.com/user-attachments/assets/eb4fd71c-fc89-4434-a83d-3ce0d611498b)
+![Character4](https://github.com/user-attachments/assets/3ac5979f-2ff4-41f4-9464-250668541a0a)
+![Character3](https://github.com/user-attachments/assets/7e434c7f-051b-4c00-b8f3-62a060c57bdf)
+![Character2](https://github.com/user-attachments/assets/d5ddbf6f-6d63-456b-9016-4fcbb07a39a8)
+![Character1](https://github.com/user-attachments/assets/db82e764-dd5c-4a4f-b849-45000a8f3358)
+
 
 ## Environment
 
