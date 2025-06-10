@@ -1,5 +1,9 @@
-# ### ## # This is our pretty COncept###
+# Game Idea
 
 
-# Katharina Schager
-Did nothing LOL
+# Mockups
+
+
+# References
+
+# Moodboard
