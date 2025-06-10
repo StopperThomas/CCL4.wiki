@@ -8,7 +8,7 @@ Why? Because the only other option is imminent doom.
 Once the timer hits 0, you're done for.
 
 In order to reach the door, you must solve several puzzle challenges.
-Your only outside contact is the ominous Scientist, who doesn’t seem to be on your side—at least not until you’re on the other side. Haha!
+Your only outside contact is the ominous [Scientist](https://github.com/StopperThomas/CCL4/wiki/The-Game#the-scientist), who doesn’t seem to be on your side—at least not until you’re on the other side. Haha!
 
 Only BroBot seems to be your friend and helper, so don’t cross him or think for one second that you're too smart to interact with him!
 
