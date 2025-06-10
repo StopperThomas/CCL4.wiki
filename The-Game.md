@@ -2,6 +2,8 @@
 
 # Story
 
+
+
 # Characters
 
 ## AutomaBro
