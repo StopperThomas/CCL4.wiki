@@ -3,6 +3,9 @@
 
 # Mockups
 ## Sketches
+![Automabro](https://github.com/user-attachments/assets/5151a3f1-e8ea-47b0-9e86-ff4afb8d8549)
+![Scientist](https://github.com/user-attachments/assets/6c7889ce-7928-4019-bff3-1992b28cb518)
+
 
 
 # References
