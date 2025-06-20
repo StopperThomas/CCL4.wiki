@@ -26,12 +26,16 @@
 
 ## Screwdrivers
 ### Screwdriver Minus
+![image](https://github.com/user-attachments/assets/60a3cd90-b0a8-428d-b545-6df98b8c4bde)
 
 ### Screwdriver Plus
+![image](https://github.com/user-attachments/assets/130cee8f-42b1-4b50-8948-f206e5954662)
 
 ### Screwdriver Y
+![image](https://github.com/user-attachments/assets/7d5d9f8e-d3e0-4960-8368-871402e205a5)
 
 ### Screwdriver Torx
+![image](https://github.com/user-attachments/assets/a8ac7f6b-4c2b-4abb-a863-5ebd701f6bef)
 
 ## Potions
 ![image](https://github.com/user-attachments/assets/7b0ff13e-620f-4673-9a5e-d059f9fa6ed7)
