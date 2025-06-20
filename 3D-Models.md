@@ -12,6 +12,13 @@
 
 ## Puzzle Items
 ## Gears
+### Large
+![image](https://github.com/user-attachments/assets/9974064f-f2c5-41e2-bbd4-ced4b9e04240)
+### Medium
+![image](https://github.com/user-attachments/assets/f1f193b7-f710-4ae0-87ea-7f2e9fed3644)
+### Small
+![image](https://github.com/user-attachments/assets/8a107897-4a32-4e12-b14f-2cf8958259ef)
+
 
 # Scene Items
 ## Furniture
