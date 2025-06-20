@@ -12,13 +12,16 @@
 # Interactables
 ## Screws
 ### Screw Minus
+![image](https://github.com/user-attachments/assets/5db69bb9-154a-4ad9-a920-9b9d59ad105d)
 
 ### Screw Plus
+![image](https://github.com/user-attachments/assets/869ef45e-e139-4cc3-a69a-8bcfe73c4b69)
 
 ### Screw Y
 ![ScrewY](https://github.com/user-attachments/assets/470b124b-f922-4153-9131-6d9e7570c2ec)
 
 ### Screw Torx
+![image](https://github.com/user-attachments/assets/794f756b-89a2-4eae-8b53-e8932e404c4d)
 
 ## Screwdrivers
 ### Screwdriver Minus
@@ -33,6 +36,7 @@
 ![image](https://github.com/user-attachments/assets/7b0ff13e-620f-4673-9a5e-d059f9fa6ed7)
 
 ## Sugarcube
+![image](https://github.com/user-attachments/assets/0a6f6082-c8dc-4952-b3cb-50c30916b303)
 
 ##Keys
 ### Desk key
@@ -95,5 +99,15 @@
 
 
 ## Clutter
+
+### Cards
+#### Ace
+![Ace_heart](https://github.com/user-attachments/assets/0707841d-50a1-4820-9c0b-c24f6a7c3873)
+
+#### King
+![King_spade](https://github.com/user-attachments/assets/53ef7242-9522-45c6-a45c-0b36141365c7)
+
+#### 10
+![10_club](https://github.com/user-attachments/assets/dd7996b8-0594-4e46-aa0f-853b2cb3a320)
 
 
