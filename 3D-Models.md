@@ -7,13 +7,15 @@
 ![image](https://github.com/user-attachments/assets/64cdd770-9411-4ed5-b6cb-f5f9fab87cca)
 
 ## BroBot
+![image](https://github.com/user-attachments/assets/f8327ba4-258d-404f-b1f4-2b328daed86f)
 
 # Interactables
 
 ## Puzzle Items
 ### Combination Lock Chest
 
-### Drawer
+### Desk
+![image](https://github.com/user-attachments/assets/fa22100d-004c-4793-82c6-9552764854b4)
 
 ### Lightbulb Puzzle
 
@@ -29,6 +31,7 @@
 ### Water Tank
 
 ### End Door
+![image](https://github.com/user-attachments/assets/db8feddc-bfa7-4efa-8cf5-ae99fc5394f0)
 
 
 ## Gears
@@ -41,6 +44,7 @@
 
 
 # Scene Items
-## Furniture
+## Furniture (Asset Store)
+
 ## Clutter
 
