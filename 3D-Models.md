@@ -43,7 +43,7 @@
 ## Sugarcube
 ![image](https://github.com/user-attachments/assets/0a6f6082-c8dc-4952-b3cb-50c30916b303)
 
-##Keys
+## Keys
 ### Desk key
 ![image](https://github.com/user-attachments/assets/38dc3b6e-e7db-4145-8a4e-528968b385fc)
 
