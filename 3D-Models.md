@@ -1,7 +1,6 @@
 # Characters
 
 ## AutomaBro
-lalala
 ## The Scientist
 ## BroBot
 
