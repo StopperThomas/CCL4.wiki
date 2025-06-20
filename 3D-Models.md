@@ -88,10 +88,6 @@
 
 
 # Scene Items
-## Furniture (Asset Store)
-
-### Chair
-![image](https://github.com/user-attachments/assets/d2e5e2db-1b4f-4c18-a379-e0a6a20d7820)
 
 ## Pages
 ### First Page
@@ -127,6 +123,18 @@
 
 ### Periodic Table
 ![image](https://github.com/user-attachments/assets/0c4db5be-62f0-4273-84b8-2299b156d20e)
+
+
+## Furniture (Asset Store)
+
+### Chair
+![image](https://github.com/user-attachments/assets/d2e5e2db-1b4f-4c18-a379-e0a6a20d7820)
+
+### Globe
+
+### Lamp
+
+### Box
 
 
 
