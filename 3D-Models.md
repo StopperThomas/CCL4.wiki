@@ -52,6 +52,8 @@
 
 ## Puzzle Items
 ### Combination Lock Chest
+![image](https://github.com/user-attachments/assets/47f38d99-13ff-4270-ba5c-8502d07d549e)
+![image](https://github.com/user-attachments/assets/9274df47-9686-4c17-a5ff-fa7464ad9b2e)
 
 ### Desk
 ![image](https://github.com/user-attachments/assets/fa22100d-004c-4793-82c6-9552764854b4)
