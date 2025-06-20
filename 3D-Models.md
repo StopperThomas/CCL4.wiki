@@ -10,6 +10,34 @@
 ![image](https://github.com/user-attachments/assets/f8327ba4-258d-404f-b1f4-2b328daed86f)
 
 # Interactables
+## Screws
+### Screw Minus
+
+### Screw Plus
+
+### Screw Y
+![ScrewY](https://github.com/user-attachments/assets/470b124b-f922-4153-9131-6d9e7570c2ec)
+
+### Screw Torx
+
+## Screwdrivers
+### Screwdriver Minus
+
+### Screwdriver Plus
+
+### Screwdriver Y
+
+### Screwdriver Torx
+
+## Potions
+![image](https://github.com/user-attachments/assets/7b0ff13e-620f-4673-9a5e-d059f9fa6ed7)
+
+## Sugarcube
+
+##Keys
+### Desk key
+
+### Lock Key
 
 ## Puzzle Items
 ### Combination Lock Chest
