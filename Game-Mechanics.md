@@ -23,6 +23,10 @@
 
 ## End Screen
 
+## Inventory
+
+## Timer
+
 
 
 
