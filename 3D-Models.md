@@ -19,7 +19,7 @@
 ![image](https://github.com/user-attachments/assets/869ef45e-e139-4cc3-a69a-8bcfe73c4b69)
 
 ### Screw Y
-![ScrewY](https://github.com/user-attachments/assets/470b124b-f922-4153-9131-6d9e7570c2ec)
+![image](https://github.com/user-attachments/assets/ce417db2-7df7-4e02-9903-7bf5219d12cc)
 
 ### Screw Torx
 ![image](https://github.com/user-attachments/assets/794f756b-89a2-4eae-8b53-e8932e404c4d)
