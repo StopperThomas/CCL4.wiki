@@ -11,6 +11,26 @@
 # Interactables
 
 ## Puzzle Items
+### Combination Lock Chest
+
+### Drawer
+
+### Lightbulb Puzzle
+
+### Screw Box
+
+### Bookshelf
+
+### Box with Key Lock
+
+### Potion Table
+![image](https://github.com/user-attachments/assets/fb4580ac-40a2-4261-9b63-ee2dd4c8a92a)
+
+### Water Tank
+
+### End Door
+
+
 ## Gears
 ### Large
 ![image](https://github.com/user-attachments/assets/9974064f-f2c5-41e2-bbd4-ced4b9e04240)
