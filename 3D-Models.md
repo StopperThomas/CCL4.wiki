@@ -88,6 +88,9 @@
 # Scene Items
 ## Furniture (Asset Store)
 
+### Chair
+![image](https://github.com/user-attachments/assets/d2e5e2db-1b4f-4c18-a379-e0a6a20d7820)
+
 ## Pages
 ### First Page
 ![image](https://github.com/user-attachments/assets/031dd83f-d0d0-4457-ba70-5f734b10007b)
