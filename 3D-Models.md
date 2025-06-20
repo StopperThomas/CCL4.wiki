@@ -10,6 +10,7 @@
 ![image](https://github.com/user-attachments/assets/f8327ba4-258d-404f-b1f4-2b328daed86f)
 
 # Interactables
+
 ## Screws
 ### Screw Minus
 ![image](https://github.com/user-attachments/assets/5db69bb9-154a-4ad9-a920-9b9d59ad105d)
@@ -40,8 +41,10 @@
 
 ##Keys
 ### Desk key
+![image](https://github.com/user-attachments/assets/38dc3b6e-e7db-4145-8a4e-528968b385fc)
 
 ### Lock Key
+![image](https://github.com/user-attachments/assets/276d0ac4-a03d-4ff6-aa64-0d30ad3a8e2d)
 
 ## Puzzle Items
 ### Combination Lock Chest
@@ -56,6 +59,7 @@
 ### Bookshelf
 
 ### Box with Key Lock
+![image](https://github.com/user-attachments/assets/492e1f8d-f45e-4d5c-8431-d4b7b542169f)
 
 ### Potion Table
 ![image](https://github.com/user-attachments/assets/fb4580ac-40a2-4261-9b63-ee2dd4c8a92a)
@@ -109,5 +113,9 @@
 
 #### 10
 ![10_club](https://github.com/user-attachments/assets/dd7996b8-0594-4e46-aa0f-853b2cb3a320)
+
+### Periodic Table
+![image](https://github.com/user-attachments/assets/0c4db5be-62f0-4273-84b8-2299b156d20e)
+
 
 
