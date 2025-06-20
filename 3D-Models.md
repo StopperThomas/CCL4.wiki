@@ -74,5 +74,26 @@
 # Scene Items
 ## Furniture (Asset Store)
 
+## Pages
+### First Page
+![image](https://github.com/user-attachments/assets/031dd83f-d0d0-4457-ba70-5f734b10007b)
+
+### Combination Lock Hint
+![image](https://github.com/user-attachments/assets/fd1bfcb8-9869-4bfe-9cac-b3564dbf62a9)
+
+### Lightbulb Puzzle Hint
+![image](https://github.com/user-attachments/assets/d5aef1f8-5acb-4a28-9bb1-7dfbb0c38b09)
+
+### Potion Table Mix Hint
+![image](https://github.com/user-attachments/assets/b4fb424c-e3b6-4efe-829b-587a70acb8f8)
+
+### Potion Table BroBot Hint
+![image](https://github.com/user-attachments/assets/4fe7375b-57f6-4010-8cef-5ae101bd9855)
+
+### Potion Table Recipes
+![image](https://github.com/user-attachments/assets/edbb159a-add4-4446-be4a-b721ba94e3e5)
+
+
 ## Clutter
+
 
