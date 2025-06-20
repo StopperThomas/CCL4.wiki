@@ -1,7 +1,7 @@
 # Characters
 
 ## AutomaBro
-![image](https://github.com/user-attachments/assets/260977f0-6f5c-4070-8226-c8e4b2ce8f52)
+![image](https://github.com/user-attachments/assets/8559cc61-2c96-4dc6-8cb1-dc002c7a6783)
 
 ## The Scientist
 ## BroBot
