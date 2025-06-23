@@ -63,8 +63,11 @@
 ### Lightbulb Puzzle
 
 ### Screw Box
+![image](https://github.com/user-attachments/assets/ab2058bd-d8fc-47c2-89e8-b59bda2d7a80)
+![image](https://github.com/user-attachments/assets/c427e77c-5f84-4536-8742-c5df38251e5a)
 
 ### Bookshelf
+![image](https://github.com/user-attachments/assets/6ac3c7a7-ba4c-465e-9b3f-629a3cea359e)
 
 ### Box with Key Lock
 ![image](https://github.com/user-attachments/assets/492e1f8d-f45e-4d5c-8431-d4b7b542169f)
