@@ -110,3 +110,6 @@
 * Simple timer mechanic that displays the time in minutes and seconds
 * Can be adjusted easily in the inspector
 * Triggers game over upon hitting 0
+
+
+# Class Diagram
