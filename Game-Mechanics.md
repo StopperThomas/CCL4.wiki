@@ -12,7 +12,7 @@
 * Objects tagged with "SceneChanger" (for now a basic Door) change between Scenes
 
 # Puzzle Mechanics
-* Not implemented yet
+
 
 # UI & Menu
 
