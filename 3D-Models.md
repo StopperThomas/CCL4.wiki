@@ -38,6 +38,7 @@
 ![image](https://github.com/user-attachments/assets/a8ac7f6b-4c2b-4abb-a863-5ebd701f6bef)
 
 ## Lightbulbs
+![image](https://github.com/user-attachments/assets/c37cf47e-acfc-443c-afa5-9142186dcf0a)
 
 ## Potions
 ![image](https://github.com/user-attachments/assets/7b0ff13e-620f-4673-9a5e-d059f9fa6ed7)
@@ -61,6 +62,7 @@
 ![image](https://github.com/user-attachments/assets/fa22100d-004c-4793-82c6-9552764854b4)
 
 ### Lightbulb Puzzle
+![image](https://github.com/user-attachments/assets/377b8211-4db9-4215-b9eb-02bb83ee2652)
 
 ### Screw Box
 ![image](https://github.com/user-attachments/assets/ab2058bd-d8fc-47c2-89e8-b59bda2d7a80)
@@ -76,9 +78,10 @@
 ![image](https://github.com/user-attachments/assets/fb4580ac-40a2-4261-9b63-ee2dd4c8a92a)
 
 ### Water Tank
+![image](https://github.com/user-attachments/assets/88112a68-23cf-42e6-ab11-af1e15195893)
 
 ### End Door
-![image](https://github.com/user-attachments/assets/db8feddc-bfa7-4efa-8cf5-ae99fc5394f0)
+![image](https://github.com/user-attachments/assets/3d3b0e71-ad09-4c65-b052-a751197c5ad3)
 
 
 ## Gears
@@ -134,14 +137,27 @@
 ![image](https://github.com/user-attachments/assets/d2e5e2db-1b4f-4c18-a379-e0a6a20d7820)
 
 ### Globe
+![image](https://github.com/user-attachments/assets/99a80c6b-66a3-4b7f-87c8-a49fb96521f0)
 
 ### Lamp
+![image](https://github.com/user-attachments/assets/c5941176-881a-452f-83fd-98d5fab48797)
 
 ### Box
+![image](https://github.com/user-attachments/assets/01dc921e-a095-4ab8-8842-3b2aa27921b8)
 
 ### Shelf
+![image](https://github.com/user-attachments/assets/ccdb9e32-5849-4c2b-bda5-bfcae3e83f5b)
 
-### Telescope
+### Bag
+![image](https://github.com/user-attachments/assets/7e5127a1-3c2b-4350-b656-b3e4ef4c34cf)
+
+### Books
+![image](https://github.com/user-attachments/assets/d3ecca10-97d4-4eab-ae64-ec815fef83aa)
+
+### Vase
+![image](https://github.com/user-attachments/assets/7810bd67-f52a-447e-a1ad-c584abb83b10)
+
+
 
 
 
