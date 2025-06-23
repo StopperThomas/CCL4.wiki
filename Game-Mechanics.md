@@ -112,6 +112,6 @@
 * Triggers game over upon hitting 0
 
 
-# Class Diagram
+# Class Diagram (Open in new tab to inspect in detail)
 ![include](https://github.com/user-attachments/assets/9206dae0-e1a8-4c00-9b74-3fe7c816ab3a)
 
