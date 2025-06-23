@@ -17,13 +17,13 @@ Thanks to our good teamwork and long working hours we were able to create all 8 
 ## User Guidelines
 ### How to Start the Game
 
-* Download and extract the .zip from the final branch.
+* Download and extract the .zip from the OneDrive.
 
 * Navigate into the extracted folder.
 
 * Navigate into the build folder.
 
-* Double-click on the game executable:
+* Double-click on the game executable: CCL4.exe
 
 * The game should launch in fullscreen.
 
