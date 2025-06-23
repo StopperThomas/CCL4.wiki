@@ -9,7 +9,7 @@ We are a group of 4 Students of the FH St. Pölten.
 As Part of our Study Programme "Creative Computing" we worked on a two week long Project where we had to build a 3D game of our choice while following certain requirements. Deciding on what to create took a while, seeing as we had to find a Project that we were interested in, fulfilled all the necessary requirements and at the same time was also doable for 4 people in 2 weeks.
 In the end we decided upon an Escape room, which we planned through beforehand so we would be able to ad/subtract Puzzles if we needed to. 
 
-Thanks to our good teamwork and long working hours we were able to create all 8 planned puzzles in time and only added a handful of items from the Unity asset store as decoration
+Thanks to our good teamwork and long working hours we were able to create all 8 planned puzzles in time and only added a handful of items from the Unity asset store as decoration.
 
 ### Group ID
 14
