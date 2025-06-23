@@ -47,7 +47,7 @@
 ## Room Part 2
 
 ### Potion Table
-5 interactable Ingredients
+* 5 interactable ingredients
 * Upon click fly to a designated triggerzone inside/above the cauldron
 * When recipe is not correct resets all the ingredients to their original place
 * When the recipe is correct, a copy of the sugar is spawned ontop of the triggerzone
