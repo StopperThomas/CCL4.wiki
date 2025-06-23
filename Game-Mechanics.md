@@ -34,17 +34,17 @@
 
 ## Game Over Screen
 
-* Simple Game over screen with backgorund and character png
+* Simple Game over screen with background and character png
 * Button to get back to the main menu and button to exit the game
 
 ## Inventory
 ![image](https://github.com/user-attachments/assets/5af9dae5-e0dd-4f5a-90f8-9ffa0daa0e0b)
 
 * Inventory panel that gets toggled on and off by the corresponding input
-* Inventory Area with slots that adapt to whatever you pick up, via an slot template that gets generated upon pick up
+* Inventory area with slots that adapt to whatever you pick up, via an slot template that gets generated upon pick up
 * Inspection area where the choosen item uses the same inspection mechanic from our in-world inspection feature
 * Euipping and unequipping from within the inventory panel
-* Dropping the item from within the inventorz and generatiung a new instance of it via the prefab
+* Dropping the item from within the inventory and generating a new instance of it via the prefab
 
 
 
