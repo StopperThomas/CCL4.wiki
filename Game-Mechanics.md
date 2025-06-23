@@ -78,6 +78,8 @@
 * Button that opens up a info panel with all the controls 
 
 ## Info Screen
+![image](https://github.com/user-attachments/assets/0668fa60-350f-4ace-8405-7e43cd8cb8cb)
+
 * Simple screen explaining the Controls of the game
 
 ## Victory Screen
@@ -87,6 +89,7 @@
 * Button to get back to the main menu
 
 ## Game Over Screen
+![image](https://github.com/user-attachments/assets/b1eda81f-150c-42ff-b8f8-1cdcfd900a55)
 
 * Simple Game over screen with background and character png
 * Button to get back to the main menu and button to exit the game
