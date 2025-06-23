@@ -1,5 +1,5 @@
 # Game Idea
-
+Our basic idea was building an escape room with a bunch of different puzzle mechanics, because it sounded fun and would still fullfill all the requirements we were given for this project. In the early planning phase we were mostly thinking about which puzzles would actually be achieveable for us to implement in the two weeks and we ended up with a list of interchangable puzzles that allowed us to adapt our workload to the actual time we would spend and to leave out some of them if the time would not be enough to implement all of our planned features. Then we worked on our story and came up with the steampunk theme and the robots/automatons that are getting invented by a scientist, that needs to test their intelligence before producing working units for sale.
 
 # Mockups
 ## Sketches
