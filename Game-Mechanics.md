@@ -23,6 +23,7 @@
 * Button that opens up a info panel with all the controls 
 
 ## Victory Screen
+![image](https://github.com/user-attachments/assets/6cd1878d-a581-4ac1-8502-51465d5c5a05)
 * Simple victory screen with a sale poster of the AutomaBro
 * Button to get back to the main menu
 
@@ -31,12 +32,13 @@
 * Button to get back to the main menu and button to exit the game
 
 ## Inventory
+![image](https://github.com/user-attachments/assets/5af9dae5-e0dd-4f5a-90f8-9ffa0daa0e0b)
 * Inventory panel that gets toggled on and off by the corresponding input
 * Inventory Area with slots that adapt to whatever you pick up, via an slot template that gets generated upon pick up
 * Inspection area where the choosen item uses the same inspection mechanic from our in-world inspection feature
 * Euipping and unequipping from within the inventory panel
 * Dropping the item from within the inventorz and generatiung a new instance of it via the prefab
-![image](https://github.com/user-attachments/assets/5af9dae5-e0dd-4f5a-90f8-9ffa0daa0e0b)
+
 
 
 
