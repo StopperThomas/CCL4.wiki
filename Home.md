@@ -11,7 +11,7 @@ In the end we decided upon an Escape room, which we planned through beforehand s
 
 Thanks to our good teamwork and long working hours we were able to create all 8 planned puzzles in time and only added a handful of items from the Unity asset store as decoration
 
-## Group ID
+### Group ID
 14
 
 
