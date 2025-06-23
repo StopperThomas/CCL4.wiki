@@ -4,9 +4,6 @@
 * First-Person Perspective
 * Camera Movement via Mouse Controls
 
-# Player Interactions
-
-
 # Environmental Interactions
 * Objects tagged with "Interactable" or "InventoryItem" have an outline when hovered with the crosshair
 * If Player presses "E" -> Object is freely rotate-able and Player Position is locked until "E" is pressed again
