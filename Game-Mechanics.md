@@ -18,9 +18,12 @@
 
 ## Start Menu
 ![image](https://github.com/user-attachments/assets/830d4d61-371e-451d-9142-5f066bb4d4bd)
-* Screenshot form isnside the game as background
+* Screenshot form inside the game as background
 * Buttons for starting the game and exiting the game
 * Button that opens up a info panel with all the controls 
+
+## Info Screen
+* Simple screen explaining the Controls of the game
 
 ## Victory Screen
 ![image](https://github.com/user-attachments/assets/6cd1878d-a581-4ac1-8502-51465d5c5a05)
