@@ -1,17 +1,76 @@
 # Player Movement
 * Basic Movement via WASD
+* Crouching
 * First-Person Perspective
 * Camera Movement via Mouse Controls
 
 # Player Interactions
-* Not implemented yet
+
 
 # Environmental Interactions
-* Objects tagged with "Interactable" have an outline when hovered with the crosshair
+* Objects tagged with "Interactable" or "InventoryItem" have an outline when hovered with the crosshair
 * If Player presses "E" -> Object is freely rotate-able and Player Position is locked until "E" is pressed again
-* Objects tagged with "SceneChanger" (for now a basic Door) change between Scenes
+* If player presses "X" in the inspection view or Click it with the left mouse button in the world the item gets put into the ivnentory
+* Objects tagged with "SceneChanger" change between Scenes
+* Objects that are euipable cna be used to interct with other objects, e.g. key opens the lock.
 
 # Puzzle Mechanics
+
+## Room Part 1
+
+### Locked Chest
+* Interactable rotating lock with 3 digit code
+* Code can be set in the inspector
+* Chest holds items withing custom colliders
+
+### Screw Box
+* Box with 4 different types of screws
+* Screws get set to isUnscrewed if interacted with the right screwdriver type equipped and retagged as InventoryItem to be able to be picked up
+* Upon completion further inpüut gets blocked
+
+### Bulb Engine
+* Two puzzles in one - first reusing the screws and then using the interactable lightbulbes scattered arounf the room
+* Euipped Screws need to match the type assigned to the screw sockets and only then get placed. If all are correct the bulb puzzle on top will be interactable. As well as the bookshelf will be interactable as well.
+* Lightbulbs get placed into the fixtures that can be assigned in the inspector as isCorrect. Lightbulbs in the correct spot chnage color to yellow giving it a light up effect. 
+* Symbold above the lightbulbs reveal the code for the bookshelf.
+
+### Book Shelf Door
+* 8 Books with the same symbols as the Bulb Engine are scattered across the shelf
+* Books are selectable and pulse light yellow when selected
+* When interacted again deselect the book
+* 4 Books must be selected for the input to be recognised
+* Books are compared to the list with the pre assigned books, if correct triggers bookshelf to slide out of the way
+* If the List is not correct Prompt tells the player to try again
+* List gets reset after fail and filled again with new input
+* Upon completion further input gets blocked
+
+## Room Part 2
+
+### Potion Table
+5 interactable Ingredients
+* Upon click fly to a designated triggerzone inside/above the cauldron
+* When recipe is not correct resets all the ingredients to their original place
+* When the recipe is correct, a copy of the sugar is spawned ontop of the triggerzone
+* When clicking the sugar it flies to the adjacent BroBot moddel and trigges the gear inside of him to slide out
+
+### Locked Box
+* Key for this is hidden inside the drawer that gets opened by completing the Tank Engine puzzle
+* Lock gets removed after being interacted with the equipped key and opens upon interacting with a click
+
+
+### Tank Engine
+* 4 Interactable Valves, 1 reset button
+* Gauge with rotating pointer
+* Valves get assigned different values in the inspector 
+* Once the target range is reached puzzle does not take further input and is set to isTankPuzzleSolved = true and opens the locked deskdrawer in the other room
+* Button to reset the pointer to its starting position
+
+### End Door
+* Puzzle Door Fram with 10 interaction points to place the cogwheel
+* Tyoe of Cogwheel must match the type given to the CogwheelSpot
+* when all are in the correct sppot triggers rotation of the door
+
+
 
 
 # UI & Menu
