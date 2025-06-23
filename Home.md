@@ -17,12 +17,12 @@ Thanks to our good teamwork and long working hours we were able to create all 8 
 ## User Guidelines
 ### How to Start the Game
 
-Download and extract the game folder from the Michi branch.
+* Download and extract the .zip from the final branch.
 
-Navigate into the extracted folder.
+* Navigate into the extracted folder.
 
-Double-click on the game executable:
+* Navigate into the build folder.
 
-On Windows: YourGameName.exe
+* Double-click on the game executable:
 
-The game should launch in fullscreen.
+* The game should launch in fullscreen.
