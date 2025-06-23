@@ -1,5 +1,3 @@
-# Logo
-
 # Story
 
 ## Once you press Start its time to ESC!
