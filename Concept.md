@@ -20,6 +20,8 @@ Our basic idea was building an escape room with a bunch of different puzzle mech
 
 
 ## Environment
+![image](https://github.com/user-attachments/assets/2395fc88-f6cc-44c7-85f0-be42a2a690b8)
+![image](https://github.com/user-attachments/assets/06f4af8f-ff0b-455a-85ce-1f68a4648e7f)
 
 # Moodboards
 ![Moodboard1](https://github.com/user-attachments/assets/08dd5392-b7f0-40fd-b29d-b095f02ce2ac)
