@@ -14,8 +14,7 @@
 
 
 ## Sound Design
-Michail took main responsibility for the Sound Design and also contributed to the 3D modeling by proving the AutomaBro model and animation. 
-
+Michail took main responsibility for the Sound Design, built his own soundbank and created many sounds himself, as well as searched and improved all the sounds used in the game. 
 ## 3D Design
 Leonie was working on puzzle obejects like the openable chests and the potion table, the Scientist with all 3 animations as well as environmental objects like the period table and notes on the wall. Also our main expert for textures, baking and exporting from belnder. Katahrina provided the BroBot model and animation as well as the models for the shelf, the desk, the tank-engine and the bulb-engine. Michail contributed the AutomaBro with the idle animation to the 3D design.
 
