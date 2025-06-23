@@ -26,3 +26,12 @@ Thanks to our good teamwork and long working hours we were able to create all 8 
 * Double-click on the game executable:
 
 * The game should launch in fullscreen.
+
+### Additional Information:
+
+Game Version: 1.0
+
+Developed with Unity 2022.3.35f1
+
+Author: Thomas Stopper, Katharina Schager, Michail Fratila, Leonie Kozak
+
