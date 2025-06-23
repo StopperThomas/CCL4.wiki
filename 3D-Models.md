@@ -154,7 +154,7 @@
 ### Books
 ![image](https://github.com/user-attachments/assets/d3ecca10-97d4-4eab-ae64-ec815fef83aa)
 
-### Vase
+### Bottle
 ![image](https://github.com/user-attachments/assets/7810bd67-f52a-447e-a1ad-c584abb83b10)
 
 
