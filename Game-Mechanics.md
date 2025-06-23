@@ -113,3 +113,4 @@
 
 
 # Class Diagram
+![image](https://github.com/user-attachments/assets/c1879e91-358a-4bbf-984a-d3ed4e8c4e1e)
