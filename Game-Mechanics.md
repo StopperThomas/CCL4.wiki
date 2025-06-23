@@ -1,15 +1,15 @@
 # Player Movement
 * Basic Movement via WASD
-* Crouching
+* Crouching with Ctrl
 * First-Person Perspective
 * Camera Movement via Mouse Controls
 
 # Environmental Interactions
-* Objects tagged with "Interactable" or "InventoryItem" have an outline when hovered with the crosshair
-* If Player presses "E" -> Object is freely rotate-able and Player Position is locked until "E" is pressed again
-* If player presses "X" in the inspection view or Click it with the left mouse button in the world the item gets put into the ivnentory
-* Objects tagged with "SceneChanger" change between Scenes
-* Objects that are euipable cna be used to interct with other objects, e.g. key opens the lock.
+* Objects tagged with `Interactable` or `InventoryItem` have an outline when hovered with the crosshair
+* If Player presses `E` -> Object is freely rotate-able and Player Position is locked until `E` is pressed again
+* If player presses `X` in the inspection view or Click it with the left mouse button in the world the item gets put into the inventory
+* Objects tagged with `SceneChanger` change between Scenes
+* Objects that are equippable can be used to interact with other objects, e.g. key opens the lock.
 
 # Puzzle Mechanics
 
@@ -22,14 +22,14 @@
 
 ### Screw Box
 * Box with 4 different types of screws
-* Screws get set to isUnscrewed if interacted with the right screwdriver type equipped and retagged as InventoryItem to be able to be picked up
-* Upon completion further inpüut gets blocked
+* Screws get set to `isUnscrewed` if interacted with the right screwdriver type equipped and retagged as `InventoryItem` to be able to be picked up
+* Upon completion further input gets blocked
 
 ### Bulb Engine
-* Two puzzles in one - first reusing the screws and then using the interactable lightbulbes scattered arounf the room
-* Euipped Screws need to match the type assigned to the screw sockets and only then get placed. If all are correct the bulb puzzle on top will be interactable. As well as the bookshelf will be interactable as well.
+* Two puzzles in one - first reusing the screws and then using the interactable lightbulbs scattered around the room
+* Equipped Screws need to match the type assigned to the screw sockets and only then get placed. If all are correct the bulb puzzle on top will be interactable. As well as the bookshelf will be interactable as well.
 * Lightbulbs get placed into the fixtures that can be assigned in the inspector as isCorrect. Lightbulbs in the correct spot chnage color to yellow giving it a light up effect. 
-* Symbold above the lightbulbs reveal the code for the bookshelf.
+* Symbols above the lightbulbs reveal the code for the bookshelf.
 
 ### Book Shelf Door
 * 8 Books with the same symbols as the Bulb Engine are scattered across the shelf
@@ -59,15 +59,13 @@
 * 4 Interactable Valves, 1 reset button
 * Gauge with rotating pointer
 * Valves get assigned different values in the inspector 
-* Once the target range is reached puzzle does not take further input and is set to isTankPuzzleSolved = true and opens the locked deskdrawer in the other room
+* Once the target range is reached puzzle does not take further input and is set to `isTankPuzzleSolved = true` and opens the locked desk drawer in the other room
 * Button to reset the pointer to its starting position
 
 ### End Door
 * Puzzle Door Fram with 10 interaction points to place the cogwheel
 * Tyoe of Cogwheel must match the type given to the CogwheelSpot
 * when all are in the correct sppot triggers rotation of the door
-
-
 
 
 # UI & Menu
@@ -103,41 +101,9 @@
 * Dropping the item from within the inventory and generating a new instance of it via the prefab
 
 
-
-
 ## Timer
 ![image](https://github.com/user-attachments/assets/a3d63fa3-a211-49c4-bc0d-75aeb05cc3b8)
 
 * Simple timer mechanic that displays the time in minutes and seconds
 * Can be adjusted easily in the inspector
 * Triggers game over upon hitting 0
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
