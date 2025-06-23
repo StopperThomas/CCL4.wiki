@@ -19,5 +19,5 @@ Michail took main responsibility for the Sound Design, built his own soundbank a
 Leonie was working on puzzle obejects like the openable chests and the potion table, the Scientist with all 3 animations as well as environmental objects like the period table and notes on the wall. Also our main expert for textures, baking and exporting from belnder. Katahrina provided the BroBot model and animation as well as the models for the shelf, the desk, the tank-engine and the bulb-engine. Michail contributed the AutomaBro with the idle animation to the 3D design.
 
 ## Coding
-Thomas was responsible for the whole player movement, interactions and inspection system as well as puzzle logic for the end door, the potiontable, the interactable chests and boxes and the key mechanics. Katharina created the inventorz system and logic for the bookshelf, tank-engine and bulb-engine puzzle. The logic for the item pickup an dthe desk was a team effort.
+Thomas was responsible for the whole player movement, interactions and inspection system as well as puzzle logic for the end door, the potiontable, the interactable chests and boxes and the key mechanics. Katharina created the inventory system and logic for the bookshelf, tank-engine and bulb-engine puzzle. The logic for the item pickup an dthe desk was a team effort.
 
