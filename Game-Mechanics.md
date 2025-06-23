@@ -36,6 +36,8 @@
 * Inspection area where the choosen item uses the same inspection mechanic from our in-world inspection feature
 * Euipping and unequipping from within the inventory panel
 * Dropping the item from within the inventorz and generatiung a new instance of it via the prefab
+![image](https://github.com/user-attachments/assets/5af9dae5-e0dd-4f5a-90f8-9ffa0daa0e0b)
+
 
 
 ## Timer
